@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="MegaMan NT Warrior - Episódio 01" tvg-logo="" group-title="MegaMan NT Warrior",MegaMan NT Warrior (Dublado) – Episódio 01
-https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/media/episode01/episode.m3u8
-#EXTINF:-1 tvg-name="Homem-Aranha e Seus Amigos Espetaculares - Episódio 01" tvg-logo="" group-title="Homem-Aranha e Seus Amigos",Homem-Aranha e Seus Amigos Espetaculares - Episódio 01
-https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/media/spidey-episodio-01/episode.m3u8
+#EXTINF:0 type="playlist",MegaMan NT Warrior
+https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/playlists/megaman-nt-warrior.m3u
+#EXTINF:0 type="playlist",Homem-Aranha e Seus Amigos
+https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/playlists/homem-aranha-e-seus-amigos.m3u
