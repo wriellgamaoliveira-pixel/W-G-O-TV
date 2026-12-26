@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1 type="video" tvg-name="Natal Shrektacular do Burro" tvg-logo="" group-title="Filmes",Natal Shrektacular do Burro (720p)
+#EXTINF:-1 type="video" tvg-name="Natal Shrektacular do Burro" tvg-logo="https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/covers/shrek-natal.png" group-title="Filmes",Natal Shrektacular do Burro (720p)
 https://github.com/wriellgamaoliveira-pixel/W-G-O-TV/releases/download/filmes-natal-shrektacular/natal-shrektacular-do-burro-720p.mp4
-#EXTINF:-1 type="video" tvg-name="Kung Fu Panda Especial de Natal" tvg-logo="" group-title="Filmes",Kung Fu Panda Especial de Natal (720p)
+#EXTINF:-1 type="video" tvg-name="Kung Fu Panda Especial de Natal" tvg-logo="https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/covers/kung-fu-panda-natal.png" group-title="Filmes",Kung Fu Panda Especial de Natal (720p)
 https://github.com/wriellgamaoliveira-pixel/W-G-O-TV/releases/download/filmes-natal-shrektacular/kung-fu-panda-especial-de-natal-720p.mp4
-#EXTINF:-1 type="video" tvg-name="A Rena que Mudou o Natal" tvg-logo="" group-title="Filmes",A Rena que Mudou o Natal
+#EXTINF:-1 type="video" tvg-name="A Rena que Mudou o Natal" tvg-logo="https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/covers/rena-natal.png" group-title="Filmes",A Rena que Mudou o Natal
 https://github.com/wriellgamaoliveira-pixel/W-G-O-TV/releases/download/filmes-natal-shrektacular/rena-que-mudou-o-natal.mp4
-#EXTINF:-1 type="video" tvg-name="O Natal Caubói da Sandy e Bob Esponja" tvg-logo="" group-title="Filmes",O Natal Caubói da Sandy e Bob Esponja
+#EXTINF:-1 type="video" tvg-name="O Natal Caubói da Sandy e Bob Esponja" tvg-logo="https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/covers/sandy-bob-esponja-natal.png" group-title="Filmes",O Natal Caubói da Sandy e Bob Esponja
 https://github.com/wriellgamaoliveira-pixel/W-G-O-TV/releases/download/filmes-natal-shrektacular/natal-cauboi-da-sandy-e-bob-esponja.mp4
-#EXTINF:-1 type="video" tvg-name="O Natal da Patrulha Canina" tvg-logo="" group-title="Filmes",O Natal da Patrulha Canina
+#EXTINF:-1 type="video" tvg-name="O Natal da Patrulha Canina" tvg-logo="https://wriellgamaoliveira-pixel.github.io/W-G-O-TV/covers/patrulha-canina-natal.png" group-title="Filmes",O Natal da Patrulha Canina
 https://github.com/wriellgamaoliveira-pixel/W-G-O-TV/releases/download/filmes-natal-shrektacular/natal-da-patrulha-canina.mp4
